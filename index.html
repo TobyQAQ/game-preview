@@ -14,6 +14,6 @@ for(const a of N.querySelectorAll('a'))a.hash==='#'+q?a.setAttribute('aria-curre
 const c=N.querySelector('[aria-current]');if(g)c.parentNode.open=true;else for(const d of N.querySelectorAll('details'))d.open=false;c.scrollIntoView({block:'nearest'});
 M.lastChild.textContent=g?g[0]+'：'+g[1].find(y=>y[0]===n)[1]:'首頁';menu(false);if(q!==last){F.contentWindow.location.replace(q+'.html?t='+Date.now());last=q}};
 addEventListener('hashchange',go);addEventListener('message',e=>{if(e.source===F.contentWindow&&typeof e.data?.go==='string'&&/^[a-z0-9]+$/.test(e.data.go))location.hash=e.data.go});go();
-const V='1798736888124',U=document.getElementById('u');U.onclick=()=>location.reload();
+const V='1798738736685',U=document.getElementById('u');U.onclick=()=>location.reload();
 const look=async()=>{if(document.hidden)return;try{const r=await fetch('version.txt?t='+Date.now(),{cache:'no-store'});if(!r.ok||(await r.text()).trim()===V)return;if((last==='home'||last==='doing')&&!N.classList.contains('o')&&sessionStorage.v!==V){sessionStorage.v=V;location.reload()}else U.hidden=false}catch{}};
 setInterval(look,60000);document.addEventListener('visibilitychange',look)}</script></body></html>
